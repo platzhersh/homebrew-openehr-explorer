@@ -1,13 +1,13 @@
 cask "openehr-explorer" do
-  version "0.10.3"
-  sha256 "bddc83530e03b56584845dc3dab1a6cd162573af14a1987d176540f9d7591c7f"
+  version "0.11.0"
+  sha256 "a0b8e42e600c7fb3da15553e806f43c311721339a7dd0207254cc0094be0d3fe"
 
   url "https://github.com/platzhersh/openehr-explorer/releases/download/v#{version}/openEHR.Explorer_#{version}_universal.dmg"
   name "openEHR Explorer"
   desc "Browse, query, and inspect any openEHR CDR"
   homepage "https://openehr-explorer.dev/"
 
-  depends_on macos: :catalina
+  depends_on macos: ">= :catalina"
 
   app "openEHR Explorer.app"
 
