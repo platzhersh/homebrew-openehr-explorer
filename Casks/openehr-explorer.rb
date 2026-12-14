@@ -1,6 +1,6 @@
 cask "openehr-explorer" do
-  version "0.14.2"
-  sha256 "b2bf330110877e483e3a7c95be94bd1c8253759913c78090e50c94c3492e4d6b"
+  version "0.15.0"
+  sha256 "839285f60dc9f1ce7f8318bfba0ee5f8ce357d38db4a3134a9e1f00519b8d5ee"
 
   url "https://github.com/platzhersh/openehr-explorer/releases/download/v#{version}/openEHR.Explorer_#{version}_universal.dmg"
   name "openEHR Explorer"
